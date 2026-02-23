@@ -1,0 +1,68 @@
+STUDENT GRADE CALCULATOR - TEST CASES
+-------------------------------------
+
+Test Case 1:
+Enter student name: Pratibha
+Enter marks (0-100): 90
+
+ RESULT FOR PRATIBHA
+Marks: 90 /100
+Grade: A
+Message: Excellent work!
+-------------------------------------
+
+Test Case 2:
+Enter student name: Moon
+Enter marks (0-100): 85
+
+ RESULT FOR MOON
+Marks: 85 /100
+Grade: B
+Message: Very Good! Keep it up!
+
+-------------------------------------
+
+Test Case 3:
+Enter student name: Anshuman
+Enter marks (0-100): 75
+
+ RESULT FOR ANSHUMAN
+Marks: 75 /100
+Grade: C
+Message: Good job! Keep improving!
+
+-------------------------------------
+
+Test Case 4:
+Enter student name: Ganga
+Enter marks (0-100): 61
+
+ RESULT FOR GANGA
+Marks: 61 /100
+Grade: D
+Message: You passed! Work a little harder!
+-------------------------------------
+
+Test Case 5:
+Enter student name: KIRTI
+Enter marks (0-100): 45
+
+ RESULT FOR KIRTI
+Marks: 45 /100
+Grade: F
+Message: Don't give up! Try again!
+-------------------------------------
+
+Test Case 6 (Invalid Marks):
+Enter student name: RITU
+Enter marks (0-100): 140
+ Marks must be between 0 and 100. Try again.
+Enter marks (0-100): ABC
+ Please enter a valid number!
+Enter marks (0-100): 23
+
+ RESULT FOR RITU
+Marks: 23 /100
+Grade: F
+Message: Don't give up! Try again!
+-------------------------------------
